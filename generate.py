@@ -13,6 +13,7 @@
 # surge.list Surge分流规则
 # quantumultx.list QuantumultX分流规则
 # quantumultx-domesticsocial.list QuantumultX分流规则，策略组名称为DomesticSocial
+import utils.session
 import os
 import sys
 
